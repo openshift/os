@@ -1,14 +1,14 @@
-[doca-x86_64]
-name=DOCA Online Repo x86_64
-baseurl=https://coprbe.devel.redhat.com/results/@partner-repos-ovs-doca/ovs-doca-3.5/custom-1-$basearch/
-enabled=1
-gpgcheck=0
-
 [doca-aarch64]
-name=DOCA Online Repo 64k
-baseurl=https://coprbe.devel.redhat.com/results/@partner-repos-ovs-doca/ovs-doca-3.5/custom-1-$basearch/
-enabled=1
-gpgcheck=0
+name=DOCA Partner Repo
+baseurl=https://packages.redhat.com/api/pulp-content/partner-repositories/@partner-repos-nvidia-doca/ovs-doca-3.3/custom-1-$basearch/
+gpgcheck=1
+gpgkey=https://partner-repositories.redhat.com/keys/RPM-GPG-KEY-redhat-partner-nvidia-doca-2 https://partner-repositories.redhat.com/keys/RPM-GPG-KEY-redhat-partner-nvidia-doca-3pq
+
+[doca-rhel-10-candidate]
+name=DOCA Partner Repo
+baseurl=https://packages.redhat.com/api/pulp-content/partner-repositories/@partner-repos-nvidia-doca/doca-rhel-10-candidate/rhel-10-$basearch/
+gpgcheck=1
+gpgkey=https://partner-repositories.redhat.com/keys/RPM-GPG-KEY-redhat-partner-nvidia-doca-2 https://partner-repositories.redhat.com/keys/RPM-GPG-KEY-redhat-partner-nvidia-doca-3pq
 
 [rhel-10.2-supp-eus]
 name=rhel-10.2-supp-eus
@@ -18,8 +18,7 @@ enabled=1
 # See: https://github.com/coreos/rhel-coreos-config/issues/146#issuecomment-4245037009
 gpgcheck=0
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
-includepkgs=mlnx*,chkconfig*
-excludepkgs=doca*
+excludepkgs=doca*,mlnx*
 
 [rhel-10.2-supp]
 name=rhel-10.2-supp
