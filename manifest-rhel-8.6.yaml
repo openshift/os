@@ -158,11 +158,8 @@ repo-packages:
   - repo: rhel-8.6-appstream
     packages:
       - nss-altfiles
-  - repo: rhel-8.6-server-ose-4.12
-    packages:
-      # Starting with 4.11, we are working with the Containers team to build
-      # certain container-tools RPMs in the RHAOS branches for RHCOS + RHEL
-      # worker nodes.
+      # Take the container-tools stack from the RHEL module. Enabling the
+      # module filters out the corresponding non-modular RHAOS packages.
       - conmon
       - container-selinux
       - containernetworking-plugins
@@ -178,5 +175,6 @@ repo-packages:
 
 modules:
   enable:
+    - container-tools:rhel8
     # qemu-guest-agent
     - virt:rhel
