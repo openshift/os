@@ -121,6 +121,11 @@ repo-packages:
     packages:
       # We want the one shipping in RHEL, not the equivalently versioned one in RHAOS
       - nss-altfiles
+      # Use RHEL builds for the container tooling instead of the RHAOS builds.
+      - conmon
+      - container-selinux
+      - containers-common
+      - podman
   - repo: rhel-9.2-server-ose-4.15
     packages:
       - conmon-rs
