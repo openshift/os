@@ -91,6 +91,11 @@ repo-packages:
   - repo: rhel-9.4-appstream
     packages:
       - nss-altfiles
+      # Use RHEL builds for the container tooling instead of the RHAOS builds.
+      - conmon
+      - container-selinux
+      - containers-common
+      - podman
   - repo: rhel-9.4-server-ose-4.17
     packages:
       - conmon-rs
