@@ -44,6 +44,10 @@ done
 echo "kernel-headers-${kernel_evr}.*" >> /etc/dnf/plugins/versionlock.list
 echo "kernel-devel-${kernel_evr}.*" >> /etc/dnf/plugins/versionlock.list
 
+# Disable ruby module streams to prevent mixing non-modular ruby with
+# module-stream subpackages (see OCPBUGS-159708)
+dnf module disable ruby -y 2>/dev/null || true
+
 # Collect all packages and additional repos from all applicable extensions
 all_packages=()
 
