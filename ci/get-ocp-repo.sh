@@ -7,8 +7,8 @@ set -euo pipefail
 
 urls=(
     # theoretically that's the only one we need
-    "http://base-5-1-rhel102.ocp.svc.cluster.local"
-    "http://base-5-1-rhel98.ocp.svc.cluster.local"
+    "http://base-5-2-rhel104.ocp.svc.cluster.local"
+    "http://base-5-2-rhel910.ocp.svc.cluster.local"
 )
 
 dest=$1; shift
